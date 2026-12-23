@@ -1,0 +1,50 @@
+name: "💡 功能需求"
+description: 想要一个新功能，或想改现在的某个做法
+title: "[需求] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: 请尽量说清「谁、在什么场景、遇到什么问题」，方便我们判断怎么做。
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - 售前工作台
+        - SOW 编写
+        - 零售全景
+        - GEO 工作台
+        - 资讯与案例
+        - AI 对话 / 平台
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 使用场景
+      description: 谁、在做什么事、为什么需要
+      placeholder: 我们在……的时候，需要……
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: 你期望的做法 / 结果
+      description: 越具体越好，有例子更好
+  - type: textarea
+    id: now
+    attributes:
+      label: 现在的替代做法 / 痛点（可选）
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: 紧急度
+      options:
+        - 不急，想到了就提
+        - 有点影响效率
+        - 比较影响工作
+        - 很急，卡住了
+    validations:
+      required: true

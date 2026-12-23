@@ -1,0 +1,30 @@
+name: "❓ 使用咨询"
+description: 不会用、找不到入口、口径有疑问
+title: "[咨询] "
+labels: ["question"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - 售前工作台
+        - SOW 编写
+        - 零售全景
+        - GEO 工作台
+        - 资讯与案例
+        - AI 对话 / 平台
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      placeholder: 我想……但不知道在哪里 / 这个字段是什么意思……
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: 你已经试过什么（可选）

@@ -1,2 +1,52 @@
-name: 🐞 Bug 报告
- description: 用的时候出错了、页面不对、数据不对
+name: "🐞 Bug 报告"
+description: 用的时候出错了、页面不对、数据不对
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确认：**一条 issue 只说一件事**；截图/数据里请**打码客户名、手机号、账号密码**等敏感信息。
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - 售前工作台
+        - SOW 编写
+        - 零售全景
+        - GEO 工作台
+        - 资讯与案例
+        - AI 对话 / 平台
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 实际结果 vs 你期望的结果
+      placeholder: 我点了……结果……；我希望……
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / 页面位置
+      description: 怎么一步步走到这里；能贴页面地址最好
+      placeholder: |
+        1. 打开 ……
+        2. 点 ……
+        3. 出现 ……
+  - type: input
+    id: when
+    attributes:
+      label: 大概什么时间 / 什么账号
+      placeholder: 今天上午，账号 xxx（只写账号名即可）
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 内容里没有客户全名、手机号、账号密码、密钥等敏感信息
+          required: true
